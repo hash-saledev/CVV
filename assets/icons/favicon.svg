@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Light document sheet -->
+  <path d="M6 2.5h13.5L26 9v20.5a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 6 29.5v-27A1.5 1.5 0 0 1 7.5 2.5z" fill="#fafafa" stroke="#2c3438" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Folded top-right corner -->
+  <path d="M19.5 2.5V9H26" fill="#f2dede" stroke="#2c3438" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Red / burgundy PDF accent band -->
+  <rect x="4" y="12.5" width="24" height="8" rx="1.6" fill="#b92b27"/>
+  <text x="16" y="18.3" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="6" font-weight="800" letter-spacing="0.5" fill="#ffffff">PDF</text>
+  <!-- Minimalist document lines -->
+  <rect x="8.5" y="23" width="15" height="1.8" rx="0.9" fill="#9ba6ac"/>
+  <rect x="8.5" y="26.5" width="10.5" height="1.8" rx="0.9" fill="#c3ccd1"/>
+</svg>
